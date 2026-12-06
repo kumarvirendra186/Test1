@@ -1,7 +1,7 @@
 name: demo1
 on: workflow_dispatch
 jobs:
-  this is my first job:
+    this is my first job:
       runs-on: ubuntu-latest
       steps:
         - run: echo "welcome to the github action world"
